@@ -1,6 +1,6 @@
 # NarraLeaf-Studio-i18n-tool
 
-用于 [NarraLeaf-Studio](https://github.com/MewBaka/NarraLeaf-Studio) 的可视化 i18n 翻译工具。
+用于 [NarraLeaf-Studio](https://github.com/NarraLeaf/NarraLeaf-Studio) 的可视化 i18n 翻译工具。
 **纯 Python 标准库 + 原生前端**，无需 Node、无需 npm、无需构建，浏览器里即可使用。
 
 A browser-based translation editor for the NarraLeaf-Studio i18n catalog. Backend is
